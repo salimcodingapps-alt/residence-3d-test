@@ -1,0 +1,1 @@
+var e=e=>e<1?.68+.27*Math.min(1,(1-e)*2):.68;export{e as t};
